@@ -4,7 +4,7 @@ Statistical outputs for Italy and its municipalities: forecasts and estimates re
 
 ## Scope
 
-This repository releases selected outputs of a research programme on the long-run trajectories of Italy's municipalities. The programme maintains an integrated dataset of public sources joined on the municipality and the year (census counts from 1861, the yearly and monthly demographic balance, public accounts and staff, elections, land use), and models estimated on it. The dataset and the models are held internally and may be published at a later date. What is released here is their output.
+This repository releases selected outputs of a research programme on the long-run trajectories of Italy's municipalities. The programme maintains an integrated dataset of public sources joined on the municipality and the year (census counts from 1861, the yearly and monthly demographic balance, public accounts and staff, elections, land use), and models estimated on it. The dataset and the models are held internally and may be published at a later date. What is released here is their output, in the form of research artifacts: each release states its claims, the evaluation fixed in advance, the evidence, and the record of what was tried, in place of a narrative paper.
 
 Every output is presented against the corresponding official statistic or projection, chiefly those of the Italian National Institute of Statistics (ISTAT): the same quantity, the same reference date, both figures in one table. Where an official forecast exists, its past vintages are also compared with what was later observed.
 
@@ -40,11 +40,29 @@ Outputs are filed by theme, then by territorial scale, then by release:
 
 **Scales.** `national`, `regional`, `provincial`, `municipal`. Units carry ISTAT's territorial codes in force at the date of issue; a release that uses another vintage of codes says so. Material that spans scales, such as the record of official projections, sits beside the scale folders of its theme.
 
-**Releases.** A release is named by its reference date and its kind: `2027-01-01_nowcast`, `2050_projection`. Kinds are `nowcast` (the reference period has begun or ended and the official figure is not yet published), `forecast` and `projection` (future periods; a projection states its assumptions as scenarios), `estimate` (a quantity with no official figure) and `record` (official forecasts against outcomes). A release folder holds:
+**Releases.** A release is named by its reference date and its kind: `2027-01-01_nowcast`, `2050_projection`. Kinds are `nowcast` (the reference period has begun or ended and the official figure is not yet published), `forecast` and `projection` (future periods; a projection states its assumptions as scenarios), `estimate` (a quantity with no official figure) and `record` (official forecasts against outcomes).
 
-- `README.md`: target, information used, evaluation fixed in advance, status;
-- the data file, in CSV, one row per territorial unit and reference date, with the official comparator in the same row where one exists;
-- `evaluation/`, added when the official figure is published.
+Each release is published as an Agent-Native Research Artifact (ARA, schema 1.0; [specification](https://github.com/ARA-Labs/Agent-Native-Research-Artifact), [arXiv:2604.24658](https://arxiv.org/abs/2604.24658)): a structured directory in place of a narrative paper, readable by a person from its first file and by a program throughout.
+
+```
+<release>/
+  PAPER.md                      entry point: what the release is, its claims in one line each, an index of the files
+  logic/
+    problem.md                  the question, and the official figure or method it is set against
+    claims.md                   falsifiable claims, each with its conditions, its status and what would refute it
+    concepts.md                 definitions of the terms used
+    experiments.md              the evaluation as declared in advance
+    solution/constraints.md     assumptions and limits
+    related_work.md             the official and published work the release depends on or is compared with
+  data/dataset.md               the public sources used, with their dates of publication
+  trace/exploration_tree.yaml   what was tried, what was abandoned, what was decided, in order
+  evidence/
+    README.md                   which file supports which claim
+    tables/  figures/           the released figures, with the official comparator in the same row
+    results/                    added when the official figure is published: the scoring
+```
+
+A claim's status is `hypothesis` until the official figure is published and the scoring is added; it then becomes `supported` or `refuted`. The release's data files are in `evidence/`. The code and the internal dataset are not part of a release; `data/dataset.md` names the public sources from which the figures derive.
 
 **Index.** [`index.csv`](index.csv) lists every release in one table: theme, scale, release, kind, reference date, date of issue, official comparator and status. It is the machine-readable entry point to the repository.
 
