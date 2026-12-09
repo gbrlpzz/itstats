@@ -21,15 +21,32 @@ The outputs are working results. Each has passed the programme's internal checks
 
 ## Structure
 
-Outputs are filed by subject, then by territorial scale, then by release:
+Outputs are filed by theme, then by territorial scale, then by release:
 
 ```
-<subject>/<scale>/<release>/
+<theme>/<scale>/<release>/
 ```
 
-- **Subject:** what is measured (`population`; further subjects are added as outputs are released).
-- **Scale:** `national`, `regional` or `municipal`, with ISTAT's territorial codes in force at the date of issue.
-- **Release:** the reference date and the kind of output, for example `2027-01-01_nowcast`. A release folder holds the data file, a note describing it, and, once the official figure is published, the evaluation.
+**Themes.** A theme is a field of measurement. The vocabulary is fixed here so that paths stay stable as outputs are added; a theme's folder is created with its first release.
+
+| Theme | Covers |
+| --- | --- |
+| `population` | Resident population, births, deaths, migration, age structure, households |
+| `economy` | Income, firms, employment |
+| `housing` | House prices, transactions, the building stock and its use |
+| `public-finance` | Municipal accounts, transfers, public investment, financial distress |
+| `institutions` | Municipal staff, local government, elections |
+| `land` | Land use and its change, land consumption, abandonment |
+
+**Scales.** `national`, `regional`, `provincial`, `municipal`. Units carry ISTAT's territorial codes in force at the date of issue; a release that uses another vintage of codes says so. Material that spans scales, such as the record of official projections, sits beside the scale folders of its theme.
+
+**Releases.** A release is named by its reference date and its kind: `2027-01-01_nowcast`, `2050_projection`. Kinds are `nowcast` (the reference period has begun or ended and the official figure is not yet published), `forecast` and `projection` (future periods; a projection states its assumptions as scenarios), `estimate` (a quantity with no official figure) and `record` (official forecasts against outcomes). A release folder holds:
+
+- `README.md`: target, information used, evaluation fixed in advance, status;
+- the data file, in CSV, one row per territorial unit and reference date, with the official comparator in the same row where one exists;
+- `evaluation/`, added when the official figure is published.
+
+**Index.** [`index.csv`](index.csv) lists every release in one table: theme, scale, release, kind, reference date, date of issue, official comparator and status. It is the machine-readable entry point to the repository.
 
 Every data file states its reference date, its date of issue, the units of each column and the source of every official figure it contains.
 
