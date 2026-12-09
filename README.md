@@ -19,13 +19,28 @@ The outputs are working results. Each has passed the programme's internal checks
 3. **Stated evaluation.** Each output states in advance the official figure it will be compared with, the error measure, and the reference methods it is compared against.
 4. **Scoring in the open.** When the official figure is published, the comparison is added to the same folder, whatever its result.
 
+## Structure
+
+Outputs are filed by subject, then by territorial scale, then by release:
+
+```
+<subject>/<scale>/<release>/
+```
+
+- **Subject:** what is measured (`population`; further subjects are added as outputs are released).
+- **Scale:** `national`, `regional` or `municipal`, with ISTAT's territorial codes in force at the date of issue.
+- **Release:** the reference date and the kind of output, for example `2027-01-01_nowcast`. A release folder holds the data file, a note describing it, and, once the official figure is published, the evaluation.
+
+Every data file states its reference date, its date of issue, the units of each column and the source of every official figure it contains.
+
 ## Outputs
 
-| Folder | Output | Compared with | Status |
+| Path | Output | Compared with | Status |
 | --- | --- | --- | --- |
-| [`population/`](population/) | Resident population of every municipality at 1 January 2027 | ISTAT's demographic balance; ISTAT's municipal projections where published | In preparation; first release December 2026 |
-| `national/` | Population of Italy and its regions to 2050: births, deaths, migration and total, with intervals | ISTAT's national and regional projections, median scenario | In preparation |
-| `projection-record/` | Past official projections for Italy against observed births, fertility and population | ISTAT, Eurostat and United Nations vintages | In preparation |
+| [`population/municipal/`](population/municipal/) | Resident population of every municipality at 1 January 2027 | ISTAT's demographic balance; ISTAT's municipal projections where published | In preparation; first release December 2026 |
+| [`population/national/`](population/national/) | Population of Italy to 2050: births, deaths, migration and total, with intervals | ISTAT's national projection, median scenario | In preparation |
+| [`population/regional/`](population/regional/) | The same by region | ISTAT's regional projections, median scenario | In preparation |
+| [`population/official-projections/`](population/official-projections/) | Past official projections for Italy against observed births, fertility and population | ISTAT, Eurostat and United Nations vintages | In preparation |
 
 ## Sources
 
@@ -35,7 +50,7 @@ The outputs rest on public data, chiefly from ISTAT: the resident population at 
 
 Cite an output by its folder, file name and commit date, for example:
 
-> Pizzi, G. (2026). *itstats: statistical outputs for Italy and its municipalities*, `population/`, release of [date]. https://github.com/gbrlpzz/itstats
+> Pizzi, G. (2026). *itstats: statistical outputs for Italy and its municipalities*, `population/municipal/2027-01-01_nowcast`, release of [date]. https://github.com/gbrlpzz/itstats
 
 ## Rights
 
