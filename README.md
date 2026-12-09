@@ -43,4 +43,5 @@ Cite an output by its folder, file name and commit date, for example:
 
 ## Contact
 
-Gabriele Pizzi — gabriele (at) liminalfutures.com
+Gabriele Pizzi — gabriele@liminalfutures.com
+
