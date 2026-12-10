@@ -1,6 +1,6 @@
 # itstats
 
-Statistical outputs for Italy and its municipalities: forecasts and estimates released as working results, each set beside the official figure.
+Statistical outputs for Italy and its municipalities: forecasts and estimates produced by an automated research laboratory and released as working results, each set beside the official figure.
 
 ## Scope
 
@@ -8,9 +8,15 @@ This repository releases selected outputs of a research programme on the long-ru
 
 Every output is presented against the corresponding official statistic or projection, chiefly those of the Italian National Institute of Statistics (ISTAT): the same quantity, the same reference date, both figures in one table. Where an official forecast exists, its past vintages are also compared with what was later observed.
 
+## How the outputs are produced
+
+The outputs are produced by a research dark factory: an automated laboratory in which AI agents fetch and curate the data, write and run the analyses, check one another's work, and compile and publish the releases. A person sets its direction and supervises it, loosely: he chooses the questions, sets the rules the system works under, and reads its reports. He does not write the code or the text, and he does not review each release before it is published.
+
+Within the system the work is divided so that no agent certifies its own result. An agent that builds a dataset does not review it; an agent that produces a result does not check it. Before a release, the main figures are rebuilt from the data by a second agent that has not seen the first one's code, the evaluation is fixed in writing before the outcome is read, and the release is scanned for consistency with the file that was issued. These are the system's own controls. They are described here so that a reader can weigh the outputs accordingly; they are not a substitute for external review.
+
 ## Status of the results
 
-The outputs are working results. Each has passed the programme's internal checks before release: estimation on earlier periods and evaluation on later ones, comparison with simple reference methods, and an independent rebuild of the main figures by an analyst who did not produce them. They have not been peer reviewed, and the underlying models are revised as the work proceeds. They are research output, and official statistics remain the reference for administrative use.
+The outputs are working results. They have passed the internal controls above and have not been peer reviewed. Releases are published automatically once those controls pass. The models and the data behind them are revised as the work proceeds, and a release may contain errors that the controls did not catch; corrections are published as new files beside the old ones. Official statistics remain the reference for administrative use. Reports of errors are welcome at the address below.
 
 ## Release protocol
 
