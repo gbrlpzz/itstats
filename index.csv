@@ -2,4 +2,4 @@ theme,scale,release,kind,reference_date,date_of_issue,official_comparator,status
 population,municipal,2027-01-01_nowcast,nowcast,2027-01-01,2026-12-09T20:41:58Z,ISTAT demographic balance; ISTAT municipal projections (base 2025) where published,released; awaiting the official figure,population/municipal/2027-01-01_nowcast/
 population,national,2050_projection,projection,2027-01-01/2050-01-01,,ISTAT national projection (median scenario),in preparation,population/national/
 population,regional,2050_projection,projection,2027-01-01/2050-01-01,,ISTAT regional projections (median scenario),in preparation,population/regional/
-population,all,official-projections_record,record,,,ISTAT; Eurostat EUROPOP; United Nations World Population Prospects,in preparation,population/official-projections/
+population,all,2026-12_record,record,2002/2025,2026-12-10,ISTAT; Eurostat EUROPOP; United Nations World Population Prospects,released,population/official-projections/2026-12_record/
