@@ -4,3 +4,4 @@ population,national,2050_projection,projection,2027-01-01/2050-01-01,,ISTAT nati
 population,regional,2050_projection,projection,2027-01-01/2050-01-01,,ISTAT regional projections (median scenario),in preparation,population/regional/
 population,all,2026-12_record,record,2002/2025,2026-12-10,ISTAT; Eurostat EUROPOP; United Nations World Population Prospects,released,population/official-projections/2026-12_record/
 population,municipal,2027-01-01_nowcast_2,nowcast,2027-01-01,2026-12-10T08:10:50Z,ISTAT demographic balance; the first issue,released; awaiting the official figure,population/municipal/2027-01-01_nowcast_2/
+population,municipal,2026-01-01_projection_2036,projection,2027-01-01/2036-01-01,2026-12-10T11:41:54Z,ISTAT demographic balance; ISTAT municipal projections (base 2025) where published,released; awaiting the official figures,population/municipal/2026-01-01_projection_2036/
