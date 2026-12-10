@@ -30,7 +30,7 @@ The outputs are produced by a research dark factory, an automated laboratory of 
 
 Themes: `population`, `economy`, `housing`, `public-finance`, `institutions`, `land`. Scales: `national`, `regional`, `provincial`, `municipal`, with ISTAT's territorial codes in force at the date of issue. A release is named by its reference date and kind (`2027-01-01_nowcast`, `2050_projection`).
 
-Each release has a `COMMITMENT.md` (what was issued and when, the test it will be put to, the SHA-256 digests of the files) and the outputs themselves under `evidence/`: the forecast or result tables and figures.
+Each release has a `COMMITMENT.md`: what was issued and when, the test it will be put to, past performance, and the SHA-256 digests of the files issued. Full forecast tables are held privately and verified against their digests at scoring; a fixed sample and the summary results are public under `evidence/`.
 
 ## Sources
 

@@ -4,12 +4,13 @@ Issued 2026-12-09T20:41:58Z. Working result, not peer reviewed. Produced by a re
 
 ## Files
 
+The full forecast is held privately; its digest is published so that the file disclosed at scoring can be verified to be the one issued. A fixed sample is public.
+
 | File | Rows | SHA-256 |
 | --- | --- | --- |
-| [`evidence/tables/forecast_2027-01-01.csv`](evidence/tables/forecast_2027-01-01.csv): the forecast for each of 7,872 municipal units, with 80% bounds and ISTAT's projection where published | 7,872 | `bf8222de007a83c088a6d0fade5a3df267d45147022d11590cd860fe056dbc20` |
-| [`evidence/tables/forecast_2027-01-01_months_model.csv`](evidence/tables/forecast_2027-01-01_months_model.csv): a second forecast, reported beside; it decides nothing | 7,872 | `1b70af265dd960a704d527a46840c3d9b0000cdeabce9c36e20f5d3478d11ec5` |
-
-Columns: ISTAT code or codes, number of municipalities in the row, name, province, population at 1 January 2026 (ISTAT, provisional), forecast for 1 January 2027, lower and upper 80% bounds, ISTAT's projection for the same date as published and applied to the same starting count.
+| Full forecast for each of 7,872 municipal units, with 80% bounds (held privately) | 7,872 | `bf8222de007a83c088a6d0fade5a3df267d45147022d11590cd860fe056dbc20` |
+| Second forecast, reported beside, decides nothing (held privately) | 7,872 | `1b70af265dd960a704d527a46840c3d9b0000cdeabce9c36e20f5d3478d11ec5` |
+| [`evidence/tables/forecast_2027-01-01_sample.csv`](evidence/tables/forecast_2027-01-01_sample.csv): 200 units of the full forecast, 50 drawn at random from each of four size classes | 200 | `67c73923ae9c34ffa0212f23d9e28b9fffafa011266d5fbd34a7c6cd9736b5e9` |
 
 ## Past performance
 
