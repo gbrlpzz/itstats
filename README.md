@@ -9,6 +9,7 @@ The outputs are produced by a research dark factory, an automated laboratory of 
 | Path | Output | Compared with | Status |
 | --- | --- | --- | --- |
 | [`population/municipal/2027-01-01_nowcast/`](population/municipal/2027-01-01_nowcast/) | Resident population of every municipality at 1 January 2027 | ISTAT's demographic balance; ISTAT's municipal projections (base 2025) where published | Released; issued 9 December 2026; awaiting ISTAT's figure |
+| [`population/municipal/2027-01-01_nowcast_2/`](population/municipal/2027-01-01_nowcast_2/) | The same, second issue | ISTAT's demographic balance; the first issue | Released; issued 10 December 2026; awaiting ISTAT's figure |
 | [`population/national/`](population/national/) | Population of Italy to 2050: births, deaths, migration and total, with intervals | ISTAT's national projection, median scenario | In preparation |
 | [`population/regional/`](population/regional/) | The same by region | ISTAT's regional projections, median scenario | In preparation |
 | [`population/official-projections/2026-12_record/`](population/official-projections/2026-12_record/) | Past official projections for Italy against observed fertility, births, deaths, migration and population: counts | ISTAT, Eurostat and United Nations vintages | Released 10 December 2026 |
