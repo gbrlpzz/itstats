@@ -2,16 +2,18 @@
 
 Issued 2026-12-09T20:41:58Z. Working result, not peer reviewed. Produced by a research dark factory, an automated laboratory of AI agents that is steered and supervised only loosely by a person.
 
-## Sealed files
-
-The forecast is held privately. Its SHA-256 digests are published here, so that the files disclosed at scoring can be verified to be the ones issued.
+## Files
 
 | File | Rows | SHA-256 |
 | --- | --- | --- |
-| Forecast for each of 7,872 municipal units, with 80% bounds and ISTAT's projection where published | 7,872 | `bf8222de007a83c088a6d0fade5a3df267d45147022d11590cd860fe056dbc20` |
-| Second forecast (months model), reported beside, decides nothing | 7,872 | `1b70af265dd960a704d527a46840c3d9b0000cdeabce9c36e20f5d3478d11ec5` |
-| Full statement of the claims below, as written on 10 December 2026 | | `3bdb7e74e07f7eb871c34fe57b1af5bd4fbedce00c01f4841665c4a7adb49e2f` |
-| Past evaluation of the rule | | `a6664efbab4c93e32025470acef538b394e36de40a711cda668f07d522a8e0ff` |
+| [`evidence/tables/forecast_2027-01-01.csv`](evidence/tables/forecast_2027-01-01.csv): the forecast for each of 7,872 municipal units, with 80% bounds and ISTAT's projection where published | 7,872 | `bf8222de007a83c088a6d0fade5a3df267d45147022d11590cd860fe056dbc20` |
+| [`evidence/tables/forecast_2027-01-01_months_model.csv`](evidence/tables/forecast_2027-01-01_months_model.csv): a second forecast, reported beside; it decides nothing | 7,872 | `1b70af265dd960a704d527a46840c3d9b0000cdeabce9c36e20f5d3478d11ec5` |
+
+Columns: ISTAT code or codes, number of municipalities in the row, name, province, population at 1 January 2026 (ISTAT, provisional), forecast for 1 January 2027, lower and upper 80% bounds, ISTAT's projection for the same date as published and applied to the same starting count.
+
+## Past performance
+
+On the outcomes of 1 January 2024 and 2025, the same rule had a median absolute error of 0.397% of a municipality's population, against 0.597% for the best trend rule (difference -0.200 points, 95% interval -0.220 to -0.180), rebuilt independently.
 
 ## What will be tested
 
@@ -21,4 +23,4 @@ Outcome: ISTAT's resident population at 1 January 2027 of each municipality, in 
 2. **Intervals.** Refuted if the share of the 7,872 units whose outcome lies within the 80% bounds is below 75% or above 85%.
 3. **Against ISTAT.** On the 2,354 units for which ISTAT publishes a base-2025 projection, ISTAT's projected change applied to the same starting count. Refuted if the forecast's median error is not below ISTAT's, or if the 95% interval of the difference does not lie entirely below zero.
 
-The scoring is added here when ISTAT publishes, whatever its result, together with the sealed files.
+The scoring is added here when ISTAT publishes, whatever its result.

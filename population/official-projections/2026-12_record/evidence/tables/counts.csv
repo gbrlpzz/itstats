@@ -1,0 +1,21 @@
+variable,producer,vintage_years,vintages,observed_below_projected
+births,Eurostat,9,2,9
+births,ISTAT,22,2,20
+births,United Nations,4,2,4
+births,all,35,6,33
+deaths,Eurostat,9,2,6
+deaths,ISTAT,22,2,10
+deaths,United Nations,4,2,1
+deaths,all,35,6,17
+net_migration_abroad,Eurostat,12,3,4
+net_migration_abroad,ISTAT,24,4,11
+net_migration_abroad,United Nations,4,2,0
+net_migration_abroad,all,40,9,15
+population_jan1,Eurostat,9,2,8
+population_jan1,ISTAT,64,7,37
+population_jan1,United Nations,6,2,2
+population_jan1,all,79,11,47
+tfr,Eurostat,12,3,10
+tfr,ISTAT,21,10,19
+tfr,United Nations,4,2,4
+tfr,all,37,15,33

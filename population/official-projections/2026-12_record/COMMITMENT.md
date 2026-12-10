@@ -16,10 +16,15 @@ Where ISTAT published a 90% interval for fertility (13 vintage-years, four proje
 
 Not claimed: why the projections ran high; anything on the quality of a producer's method.
 
-## Sealed file
+![Fertility: each ISTAT projection and the observed values](evidence/figures/fertility_projected_and_observed.png)
+
+In the figure, a projection for which only some years were published is drawn with straight lines between those years; such segments are not in the table or the counts.
+
+## Files
 
 | File | Rows | SHA-256 |
 | --- | --- | --- |
-| Table of each projection, quantity and year: projected value, bounds where published, observed value | 226 | `2dd410ee273f40a2ebc7e4ba5790384eefe2a57221c6918a987be36244fc7e63` |
+| [`evidence/tables/vintage_years.csv`](evidence/tables/vintage_years.csv): each projection, quantity and year, with the projected value, bounds where published, and the observed value | 226 | `2dd410ee273f40a2ebc7e4ba5790384eefe2a57221c6918a987be36244fc7e63` |
+| [`evidence/tables/counts.csv`](evidence/tables/counts.csv): the counts above, by producer | | |
 
 Sources: ISTAT, population projections and demographic balance; Eurostat, EUROPOP; United Nations, World Population Prospects 2019, 2022, 2024.
