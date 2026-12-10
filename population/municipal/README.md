@@ -20,6 +20,10 @@ Public figures from ISTAT available on the day of issue: the resident population
 
 The comparison will be added to this folder when ISTAT publishes the figure.
 
-## Status
+## Releases
 
-In preparation. No forecast has been released yet.
+| Release | Issued | Status |
+| --- | --- | --- |
+| [`2027-01-01_nowcast/`](2027-01-01_nowcast/) | 2026-12-09T20:41:58Z | Released. Claims are `hypothesis` until ISTAT publishes the population at 1 January 2027 (first form expected February to April 2027; final form about December 2027) |
+
+The release is an Agent-Native Research Artifact: start from its [`PAPER.md`](2027-01-01_nowcast/PAPER.md). The forecast table is [`evidence/tables/forecast_2027-01-01.csv`](2027-01-01_nowcast/evidence/tables/forecast_2027-01-01.csv).
